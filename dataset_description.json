@@ -1,0 +1,35 @@
+{
+  "Name": "Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Bart van Trigt",
+    "Eva Galjee",
+    "Marco J. M. Hoozemans",
+    "Frans C. T. van der Helm",
+    "Dirkjan H. E. J. Veeger"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-NC-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "This research was conducted in accordance with the Declaration of Helsinki and the local ethics committee of the Technical University Delft approved the research protocol. Informed consent was obtained from all participants after being informed of the procedure of the study."
+  ],
+  "ReferencesAndLinks": [
+    "https://data.4tu.nl/articles/dataset/17021966",
+    "https://doi.org/10.3389/fspor.2021.698592"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.4tu.nl/articles/dataset/17021966",
+      "DOI": "10.4121/17021966"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

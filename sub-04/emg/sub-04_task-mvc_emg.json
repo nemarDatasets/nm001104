@@ -1,0 +1,28 @@
+{
+  "TaskName": "mvc",
+  "Manufacturer": "Plux Biosignals",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 374.4565,
+  "RecordingType": "continuous",
+  "EMGReference": "Bipolar active sensor",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Unilateral throwing-arm surface EMG electrodes over elbow and shoulder muscles (flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps lateralis, biceps brachii, pectoralis major) plus optical LED sync channel.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 7,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 25,
+      "LowpassCutoff": 500
+    }
+  },
+  "ManufacturersModelName": "BioPlux research (16-bit, gain 506)",
+  "TaskDescription": "Maximum voluntary contraction (MVC) trials (3s ramp-up, 3s hold, 3s release x 3 reps).",
+  "InstitutionName": "Delft University of Technology"
+}

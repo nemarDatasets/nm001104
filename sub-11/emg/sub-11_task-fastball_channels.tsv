@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	target_muscle
+FPM	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	flexor pronator mass
+PT	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	pronator teres
+ESM	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	extensor supinator mass
+Anc	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	anconeus
+TricLa	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	triceps brachii lateralis
+Bic	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	biceps brachii
+PM	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a	pectoralis major
+LED	MISC	n/a	0.0	1000.0	Miscellaneous	2000.0	good	n/a	n/a
