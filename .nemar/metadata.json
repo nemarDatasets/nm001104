@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bart van Trigt": {},
+    "Eva Galjee": {},
+    "Marco J. M. Hoozemans": {},
+    "Frans C. T. van der Helm": {},
+    "Dirkjan H. E. J. Veeger": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.4121/17021966",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fspor.2021.698592",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001104",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001104",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "846 MB (24 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Surface EMG recordings from 11 uninjured baseball pitchers performing maximum voluntary contractions and 15 fastball pitches each. The data support evaluation of elbow muscle activation and co-contraction levels at maximal external rotation during fastball pitching. This is a BIDS conversion of the original 4TU.ResearchData release.",
+  "methods_description": "Surface EMG was recorded at 2000 Hz (16-bit BioPlux research device, hardware gain 506, 25-500 Hz analog bandpass filter). Raw unsigned ADC values from OpenSignals text files were converted to Volts using the BioPlux transfer specification, with an optical LED channel used for synchronization. Tasks comprised maximum voluntary contractions and fastball pitches.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "baseball pitching"
+    },
+    {
+      "term": "fastball"
+    },
+    {
+      "term": "elbow muscles"
+    },
+    {
+      "term": "co-contraction"
+    },
+    {
+      "term": "muscle activation"
+    }
+  ],
+  "source_hash": "8ef886eecad52184ed2c4a44f443f33f7a64a930877333b91d30ff028cae91ed"
+}
