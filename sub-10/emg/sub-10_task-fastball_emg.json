@@ -9,7 +9,7 @@
   "EMGReference": "Bipolar active sensor",
   "EMGGround": "n/a",
   "EMGPlacementScheme": "Other",
-  "EMGPlacementSchemeDescription": "Unilateral throwing-arm surface EMG electrodes over elbow and shoulder muscles (flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps lateralis, biceps brachii, pectoralis major) plus optical LED sync channel.",
+  "EMGPlacementSchemeDescription": "Unilateral throwing-arm surface EMG electrodes over six elbow muscles (flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps lateralis, biceps brachii; shoulder pectoralis major PM channel absent for sub-10) plus optical LED sync channel.",
   "EEGChannelCount": 0,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,

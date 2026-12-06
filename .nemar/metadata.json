@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication: Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
-  "description": "Surface electromyography recordings from 11 uninjured male baseball pitchers, converted to BIDS-EMG format from the 4TU.ResearchData deposit. Eight channels covering six elbow muscles, one shoulder muscle (pectoralis major) and an LED synchronization channel were recorded during maximum voluntary contraction trials and 15 fastball pitches per pitcher. The data support analysis of elbow muscle activation and co-contraction at maximal external rotation in fastball pitching.",
+  "description": "BIDS-EMG (2000 Hz BioPlux, 25-500 Hz analog bandpass, uV) conversion of 11 baseball pitchers (22 BDF files, 5.16 h; 8 channels for 10 pitchers with FPM/PT/ESM/Anc/TricLa/Bic/PM + LED, 7 channels for sub-10 with PM absent) from 4TU.ResearchData v3 (10.4121/17021966.v3, CC-BY-NC-4.0).",
   "methods_description": "Recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system (25-500 Hz analog bandpass, gain 506, bipolar active surface electrodes). The upstream OpenSignals 16-bit ADC text files were converted linearly to Volts using the BioPlux transfer specification and written as 24-bit BDF files with MNE-BIDS, with no additional filtering or resampling. An LED channel provided optical synchronization.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",

@@ -12,11 +12,11 @@
       "Name": "MNE-BIDS",
       "Version": "0.20.0",
       "CodeURL": "https://mne.tools/mne-bids/",
-      "Description": "Conversion of 4TU.ResearchData v3 EMGData_v2.zip OpenSignals 16-bit ADC .txt recordings into 24-bit BDF in Volts using the BioPlux hardware transfer specification."
+      "Description": "Conversion of 4TU.ResearchData v3 EMGData_v2.zip OpenSignals 16-bit ADC .txt recordings via the BioPlux hardware transfer specification to SI Volts in Python and written by MNE-BIDS into 24-bit BDF with EMG signals scaled in microvolts (uV) and unscaled 0-3 V optical LED sync in MISC."
     }
   ],
   "License": "CC-BY-NC-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "This research was conducted in accordance with the Declaration of Helsinki and the local ethics committee of the Technical University Delft approved the research protocol. Informed consent was obtained from all participants after being informed of the procedure of the study."
   ],

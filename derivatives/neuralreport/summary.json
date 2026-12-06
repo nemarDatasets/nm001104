@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-04T02:27:58+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
+  "dataset_title": "Data underlying the publication: Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",
