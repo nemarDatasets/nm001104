@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication: Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
-  "description": "BIDS-EMG (2000 Hz BioPlux, 25-500 Hz analog bandpass, uV) conversion of 11 baseball pitchers (22 BDF files, 5.16 h; 8 channels for 10 pitchers with FPM/PT/ESM/Anc/TricLa/Bic/PM + LED, 7 channels for sub-10 with PM absent) from 4TU.ResearchData v3 (10.4121/17021966.v3, CC-BY-NC-4.0).",
-  "methods_description": "Recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system (25-500 Hz analog bandpass, gain 506, bipolar active surface electrodes). The upstream OpenSignals 16-bit ADC text files were converted linearly to Volts using the BioPlux transfer specification and written as 24-bit BDF files with MNE-BIDS, with no additional filtering or resampling. An LED channel provided optical synchronization.",
+  "description": "Surface electromyography (EMG) recordings from 11 uninjured male baseball pitchers, converted to BIDS-EMG from the 4TU.ResearchData deposit. Recordings cover maximum voluntary contraction trials and 15 fastball pitches per participant. Six elbow muscles and, for most participants, the pectoralis major were recorded, together with an optical LED synchronization channel. The data support analysis of elbow muscle activation and co-contraction at maximal external rotation in fastball pitching.",
+  "methods_description": "EMG was recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system using bipolar active surface electrodes, a 25-500 Hz analog bandpass filter and a gain of 506. Channels covered the flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps brachii lateralis, biceps brachii and pectoralis major (not recorded for one participant). An optical LED channel provided synchronization. Raw OpenSignals 16-bit ADC values were converted to volts with the BioPlux transfer function and written as 24-bit BDF files in microvolts using MNE-BIDS, with no additional filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,15 +15,18 @@
   },
   "keywords": [
     {
+      "term": "EMG"
+    },
+    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
+      "term": "baseball pitching"
     },
     {
-      "term": "baseball pitching"
+      "term": "fastball"
     },
     {
       "term": "elbow muscles"
@@ -78,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0efd3221dcc1efa1af8b23bb99dc99020b5c68b8bbcbf790391a564653152a0b"
+  "source_hash": "d324ccb6401edb6028dcb2c2d1df3d1f4aab3e6c3af4d1977c8f32d07dcb768e"
 }
