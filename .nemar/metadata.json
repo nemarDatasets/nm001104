@@ -2,29 +2,21 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication: Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching",
-  "description": "Surface electromyography (EMG) recordings from 11 uninjured male baseball pitchers, converted to BIDS-EMG from the 4TU.ResearchData deposit. Recordings cover maximum voluntary contraction trials and 15 fastball pitches per participant. Six elbow muscles and, for most participants, the pectoralis major were recorded, together with an optical LED synchronization channel. The data support analysis of elbow muscle activation and co-contraction at maximal external rotation in fastball pitching.",
-  "methods_description": "EMG was recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system using bipolar active surface electrodes, a 25-500 Hz analog bandpass filter and a gain of 506. Channels covered the flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps brachii lateralis, biceps brachii and pectoralis major (not recorded for one participant). An optical LED channel provided synchronization. Raw OpenSignals 16-bit ADC values were converted to volts with the BioPlux transfer function and written as 24-bit BDF files in microvolts using MNE-BIDS, with no additional filtering or resampling.",
+  "description": "Surface electromyography (EMG) recordings from 11 uninjured male baseball pitchers, converted to BIDS from version 3 of the 4TU.ResearchData deposit. The recordings cover maximum voluntary contraction trials and 15 fastball pitches per participant. Six elbow muscles and one shoulder muscle were recorded. The data were used to examine elbow muscle activation and co-contraction at maximal external rotation in fastball pitching.",
+  "methods_description": "EMG was recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system using bipolar active surface electrodes, a 25-500 Hz analog bandpass filter and a gain of 506. Channels covered flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps brachii lateralis, biceps brachii and pectoralis major, plus an optical LED synchronization channel. Raw OpenSignals ADC values were converted to volts and written to 24-bit BDF in microvolts with MNE-BIDS. No filtering or resampling was applied.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Bart van Trigt",
-    "Dirkjan H. E. J. Veeger",
-    "Frans C. T. van der Helm"
-  ],
   "keywords": [
-    {
-      "term": "EMG"
-    },
     {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "baseball pitching"
+      "term": "EMG"
     },
     {
-      "term": "fastball"
+      "term": "baseball pitching"
     },
     {
       "term": "elbow muscles"
@@ -79,5 +71,10 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d324ccb6401edb6028dcb2c2d1df3d1f4aab3e6c3af4d1977c8f32d07dcb768e"
+  "authors": {
+    "Bart van Trigt": {},
+    "Dirkjan H. E. J. Veeger": {},
+    "Frans C. T. van der Helm": {}
+  },
+  "source_hash": "ba6990fb11eb3ff7d17c1888d06f96adcf772ddb79af3cd786515b39ea1ef366"
 }
