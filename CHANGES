@@ -1,3 +1,9 @@
+1.0.2 2026-12-06
+  - Restored the full verbatim 4TU.ResearchData dataset title in dataset_description.json Name and README.md ('Data underlying the publication: Establishing the Role of Elbow Muscles by Evaluating Muscle Activation and Co-contraction Levels at Maximal External Rotation in Fastball Pitching').
+  - Pinned exact 4TU.ResearchData version 3 (doi:10.4121/17021966.v3, https://data.4tu.nl/articles/dataset/17021966/3) across SourceDatasets, ReferencesAndLinks, HowToAcknowledge, LICENSE, and README.md, and aligned Authors with the three 4TU dataset creators.
+  - Clarified in README.md that surface EMG + LED sync recordings from EMGData_v2.zip (v3) were converted while 240 Hz pitch videos in Kinematics.zip were omitted, and recorded the 25-500 Hz BioPlux analog bandpass filter in *_emg.json and *_channels.tsv.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-04
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

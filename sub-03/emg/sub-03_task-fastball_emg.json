@@ -17,12 +17,12 @@
   "MiscChannelCount": 1,
   "TriggerChannelCount": 0,
   "HardwareFilters": {
-    "Bandpass": {
-      "HighpassCutoff": 25,
-      "LowpassCutoff": 500
+    "BandpassFilter": {
+      "LowCutoffHz": 25.0,
+      "HighCutoffHz": 500.0
     }
   },
-  "ManufacturersModelName": "BioPlux research (16-bit, gain 506)",
+  "ManufacturersModelName": "BioPlux",
   "TaskDescription": "Fifteen consecutive maximum-effort baseball fastball pitches from pitching mound.",
   "InstitutionName": "Delft University of Technology"
 }

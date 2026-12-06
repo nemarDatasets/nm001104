@@ -17,12 +17,12 @@
   "MiscChannelCount": 1,
   "TriggerChannelCount": 0,
   "HardwareFilters": {
-    "Bandpass": {
-      "HighpassCutoff": 25,
-      "LowpassCutoff": 500
+    "BandpassFilter": {
+      "LowCutoffHz": 25.0,
+      "HighCutoffHz": 500.0
     }
   },
-  "ManufacturersModelName": "BioPlux research (16-bit, gain 506)",
+  "ManufacturersModelName": "BioPlux",
   "TaskDescription": "Maximum voluntary contraction (MVC) trials (3s ramp-up, 3s hold, 3s release x 3 reps).",
   "InstitutionName": "Delft University of Technology"
 }
