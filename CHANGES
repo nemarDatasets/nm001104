@@ -1,3 +1,7 @@
+1.0.4 2026-12-06
+  - Replaced the inaccurate README.md sentence referencing a separate 2020 record with the verified 4TU.ResearchData file history across versions 1-3 of 10.4121/17021966 (all three versions include Kinematics.zip; v1 held EMGData.zip, v2 added EMGData_v2.zip, v3 kept EMGData_v2.zip and dropped EMGData.zip; this deposit converts EMGData_v2.zip from v3 and omits Kinematics.zip).
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-06
   - Updated EMG channel units from 'V' to 'uV' across all 22 *_channels.tsv files to match the MNE-BIDS 24-bit BDF header physical dimension (phys_dim='uV', range -2964.43..+2964.34 uV), and documented the ADC -> SI Volts -> BDF microvolts scaling plus the MNE-BIDS BDF prefiltering placeholder ('HP:0.0Hz LP:1000.0Hz N:50.0Hz') in dataset_description.json and README.md.
   - Corrected README.md and sub-10 *_emg.json channel descriptions to use the exact 'PM' (pectoralis major) channel label and document that 10 pitchers (20 files) have 8 channels (7 EMG + LED) while sub-10 (pp10, 2 files) has 7 channels (6 elbow EMG + LED, PM absent), and updated derivatives/neuralreport/summary.json dataset_title.

@@ -6,13 +6,11 @@
   "methods_description": "EMG was recorded at 2000 Hz with a 16-bit Plux Biosignals BioPlux system using bipolar active surface electrodes, a 25-500 Hz analog bandpass filter and a gain of 506. Channels covered the flexor pronator mass, pronator teres, extensor supinator mass, anconeus, triceps brachii lateralis, biceps brachii and pectoralis major (not recorded for one participant). An optical LED channel provided synchronization. Raw OpenSignals 16-bit ADC values were converted to volts with the BioPlux transfer function and written as 24-bit BDF files in microvolts using MNE-BIDS, with no additional filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Bart van Trigt": {},
-    "Eva Galjee": {},
-    "Marco J. M. Hoozemans": {},
-    "Frans C. T. van der Helm": {},
-    "Dirkjan H. E. J. Veeger": {}
-  },
+  "authors": [
+    "Bart van Trigt",
+    "Dirkjan H. E. J. Veeger",
+    "Frans C. T. van der Helm"
+  ],
   "keywords": [
     {
       "term": "EMG"
